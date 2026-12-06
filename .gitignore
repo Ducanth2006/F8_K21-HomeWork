@@ -1,0 +1,6 @@
+# Bỏ qua toàn bộ các file biến môi trường
+.env
+.env.*
+
+# Giữ lại file mẫu (nếu có)
+!.env.example

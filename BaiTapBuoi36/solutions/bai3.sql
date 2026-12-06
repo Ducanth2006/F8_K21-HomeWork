@@ -58,4 +58,4 @@ WHERE OrderDate >= '2026-06-01'
 -- SARGable là điều kiện cho phép tận dụng index để tìm kiếm dữ liệu hiệu quả 
 -- Kết luận: Q2 tối ưu hơn Q1.
 
--- tác hại nhiều index trên một bảng đó là ảnh đến hiệu năng của các lệnh insert , update , delete do phải xử lý cả bên b-tree của index , ảnh hưởng đến dung lượng lưu trữ 
+-- 3.6 tác hại nhiều index trên một bảng đó là ảnh đến hiệu năng của các lệnh insert , update , delete do phải xử lý cả bên b-tree của index , ảnh hưởng đến dung lượng lưu trữ 
